@@ -1,0 +1,330 @@
+[
+  {
+    "module": "M1_Intro_Programming",
+    "user_id": "student_001",
+    "input": {
+      "redo_topics": [
+        "variables",
+        "loops"
+      ],
+      "flagged_topics": [
+        "loops",
+        "functions"
+      ]
+    },
+    "analysis": {
+      "current_priority_topics": {
+        "critical": [
+          "loops"
+        ],
+        "high": [
+          "functions",
+          "variables"
+        ]
+      },
+      "weakness_prompts": {
+        "critical": "User shows critical weakness in: loops. These topics require immediate attention and will be reinforced across multiple modules.",
+        "high": "User shows high priority weakness in: functions, variables. These topics need focused review in the current module."
+      },
+      "topic_tracker_details": {
+        "loops": {
+          "priority": "critical",
+          "remaining_modules": 1,
+          "first_seen_module": "M1_Intro_Programming"
+        },
+        "functions": {
+          "priority": "high",
+          "remaining_modules": 0,
+          "first_seen_module": "M1_Intro_Programming"
+        },
+        "variables": {
+          "priority": "high",
+          "remaining_modules": 0,
+          "first_seen_module": "M1_Intro_Programming"
+        }
+      },
+      "module_history": [
+        {
+          "module_id": "M1_Intro_Programming",
+          "critical": [
+            "loops"
+          ],
+          "high": [
+            "functions",
+            "variables"
+          ]
+        }
+      ],
+      "total_tracked_topics": 3
+    }
+  },
+  {
+    "module": "M2_Data_Structures",
+    "user_id": "student_001",
+    "input": {
+      "redo_topics": [
+        "arrays"
+      ],
+      "flagged_topics": [
+        "dictionaries"
+      ]
+    },
+    "analysis": {
+      "current_priority_topics": {
+        "critical": [
+          "loops"
+        ],
+        "high": [
+          "dictionaries",
+          "arrays"
+        ]
+      },
+      "weakness_prompts": {
+        "critical": "User shows critical weakness in: loops. These topics require immediate attention and will be reinforced across multiple modules.",
+        "high": "User shows high priority weakness in: dictionaries, arrays. These topics need focused review in the current module."
+      },
+      "topic_tracker_details": {
+        "loops": {
+          "priority": "critical",
+          "remaining_modules": 1,
+          "first_seen_module": "M1_Intro_Programming"
+        },
+        "dictionaries": {
+          "priority": "high",
+          "remaining_modules": 0,
+          "first_seen_module": "M2_Data_Structures"
+        },
+        "arrays": {
+          "priority": "high",
+          "remaining_modules": 0,
+          "first_seen_module": "M2_Data_Structures"
+        }
+      },
+      "module_history": [
+        {
+          "module_id": "M1_Intro_Programming",
+          "critical": [
+            "loops"
+          ],
+          "high": [
+            "functions",
+            "variables"
+          ]
+        },
+        {
+          "module_id": "M2_Data_Structures",
+          "critical": [],
+          "high": [
+            "dictionaries",
+            "arrays"
+          ]
+        }
+      ],
+      "total_tracked_topics": 3
+    }
+  },
+  {
+    "module": "M3_Algorithms",
+    "user_id": "student_001",
+    "input": {
+      "redo_topics": [
+        "sorting",
+        "loops"
+      ],
+      "flagged_topics": [
+        "loops",
+        "searching"
+      ]
+    },
+    "analysis": {
+      "current_priority_topics": {
+        "critical": [
+          "loops"
+        ],
+        "high": [
+          "sorting",
+          "searching"
+        ]
+      },
+      "weakness_prompts": {
+        "critical": "User shows critical weakness in: loops. These topics require immediate attention and will be reinforced across multiple modules.",
+        "high": "User shows high priority weakness in: sorting, searching. These topics need focused review in the current module."
+      },
+      "topic_tracker_details": {
+        "loops": {
+          "priority": "critical",
+          "remaining_modules": 1,
+          "first_seen_module": "M3_Algorithms"
+        },
+        "sorting": {
+          "priority": "high",
+          "remaining_modules": 0,
+          "first_seen_module": "M3_Algorithms"
+        },
+        "searching": {
+          "priority": "high",
+          "remaining_modules": 0,
+          "first_seen_module": "M3_Algorithms"
+        }
+      },
+      "module_history": [
+        {
+          "module_id": "M1_Intro_Programming",
+          "critical": [
+            "loops"
+          ],
+          "high": [
+            "functions",
+            "variables"
+          ]
+        },
+        {
+          "module_id": "M2_Data_Structures",
+          "critical": [],
+          "high": [
+            "dictionaries",
+            "arrays"
+          ]
+        },
+        {
+          "module_id": "M3_Algorithms",
+          "critical": [
+            "loops"
+          ],
+          "high": [
+            "sorting",
+            "searching"
+          ]
+        }
+      ],
+      "total_tracked_topics": 3
+    }
+  },
+  {
+    "module": "M4_Advanced_Topics",
+    "user_id": "student_001",
+    "input": {
+      "redo_topics": [],
+      "flagged_topics": [
+        "recursion"
+      ]
+    },
+    "analysis": {
+      "current_priority_topics": {
+        "critical": [
+          "loops"
+        ],
+        "high": [
+          "recursion"
+        ]
+      },
+      "weakness_prompts": {
+        "critical": "User shows critical weakness in: loops. These topics require immediate attention and will be reinforced across multiple modules.",
+        "high": "User shows high priority weakness in: recursion. These topics need focused review in the current module."
+      },
+      "topic_tracker_details": {
+        "loops": {
+          "priority": "critical",
+          "remaining_modules": 1,
+          "first_seen_module": "M3_Algorithms"
+        },
+        "recursion": {
+          "priority": "high",
+          "remaining_modules": 0,
+          "first_seen_module": "M4_Advanced_Topics"
+        }
+      },
+      "module_history": [
+        {
+          "module_id": "M2_Data_Structures",
+          "critical": [],
+          "high": [
+            "dictionaries",
+            "arrays"
+          ]
+        },
+        {
+          "module_id": "M3_Algorithms",
+          "critical": [
+            "loops"
+          ],
+          "high": [
+            "sorting",
+            "searching"
+          ]
+        },
+        {
+          "module_id": "M4_Advanced_Topics",
+          "critical": [],
+          "high": [
+            "recursion"
+          ]
+        }
+      ],
+      "total_tracked_topics": 2
+    }
+  },
+  {
+    "module": "M5_Final_Review",
+    "user_id": "student_001",
+    "input": {
+      "redo_topics": [
+        "objects"
+      ],
+      "flagged_topics": []
+    },
+    "analysis": {
+      "current_priority_topics": {
+        "critical": [
+          "loops"
+        ],
+        "high": [
+          "objects"
+        ]
+      },
+      "weakness_prompts": {
+        "critical": "User shows critical weakness in: loops. These topics require immediate attention and will be reinforced across multiple modules.",
+        "high": "User shows high priority weakness in: objects. These topics need focused review in the current module."
+      },
+      "topic_tracker_details": {
+        "loops": {
+          "priority": "critical",
+          "remaining_modules": 1,
+          "first_seen_module": "M3_Algorithms"
+        },
+        "objects": {
+          "priority": "high",
+          "remaining_modules": 1,
+          "first_seen_module": "M5_Final_Review"
+        }
+      },
+      "module_history": [
+        {
+          "module_id": "M3_Algorithms",
+          "critical": [
+            "loops"
+          ],
+          "high": [
+            "sorting",
+            "searching"
+          ]
+        },
+        {
+          "module_id": "M4_Advanced_Topics",
+          "critical": [],
+          "high": [
+            "recursion"
+          ]
+        },
+        {
+          "module_id": "M5_Final_Review",
+          "critical": [],
+          "high": [
+            "objects"
+          ]
+        }
+      ],
+      "total_tracked_topics": 2
+    }
+  }
+]
